@@ -61,6 +61,18 @@ I build full-stack products across business operations, AI automation, and consu
 
 ---
 
+## Selected Work at Crux-Sphere
+
+| Project | My work |
+| --- | --- |
+| **Arete · Fitness & Activity Tracking** | I worked on a React Native fitness app, improving live location tracking and calorie calculations. I added indoor treadmill tracking with step calibration and built meal reminders. |
+| **Editor Management · Reporting & Admin Workflows** | I improved reporting for a content operations dashboard. I added authentication to weekly and monthly CSV and Excel exports, corrected how the system counts uploads within a reporting period, and grouped social accounts by channel in forms and exports. |
+| **Becoming Bodha · Wellness Assessments** | I built the Ayurveda assessment and paid report flow across the web app and backend. I localized the assessment experience, improved the mobile layout, and worked on session handling and payment verification for Dharma assessments. |
+| **Social Account Management · Workflow Dashboard** | I made automated workflows easier to troubleshoot by showing failures clearly, improving account reconnection, and guiding users when workflow outputs changed. On the backend, I added input and session validation and handled empty results. |
+| **Xandre · Multi-Region Commerce** | I worked across the Japan and US storefronts, shared backend, and admin dashboard. I added regional advertising controls and reporting, enabled US signup and membership test checkout, and corrected US pricing and payment currency. |
+
+---
+
 ## 🛠️ Tech Stack & Tools
 <div align="center">
 
