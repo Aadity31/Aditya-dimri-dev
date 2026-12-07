@@ -41,7 +41,7 @@ const aditya = {
 
 ---
 
-## Selected Work at SifakaLabs
+## Selected Work 
 
 I build full-stack products across business operations, AI automation, and consumer apps. My work spans product architecture, backend APIs, web and mobile interfaces, and the integrations that connect them.
 
