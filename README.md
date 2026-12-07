@@ -41,6 +41,26 @@ const aditya = {
 
 ---
 
+## Selected Work at SifakaLabs
+
+I build full-stack products across business operations, AI automation, and consumer apps. My work spans product architecture, backend APIs, web and mobile interfaces, and the integrations that connect them.
+
+| Project | My work |
+| --- | --- |
+| **Medistore ERP** | I built store operations features for a medical warehouse ERP, including sales workflows, a live reporting dashboard, and analytics. |
+| **TravelnFlex · Web** | I built workflows for a travel marketplace, including package add-ons, support tickets, and account recovery. I separated booking cancellations from activity issues so each could be handled on its own. |
+| **TravelnFlex · Mobile** | I set up separate React Native apps for travelers and guides and laid the groundwork for connecting both apps to the travel platform’s backend. |
+| **Neptune · Web** | I made Neptune installable as a standalone web app, added a floating mini-player, and set up automated build and test checks. |
+| **Neptune · Android** | I built sign-in and account creation flows, added signed-out preview limits, and connected the app to its music service on startup. |
+| **Cynvara** | I built vault APIs and file and backup workflows for an encrypted personal vault, and connected the interface to the backend. |
+| **Sifaka AI** | I built features for an AI assistant with desktop and web interfaces, including synchronized music playback and recovery for interrupted downloads. |
+| **Sifaka Labs Website** | I built parts of the company website and refined its mobile experience, including touch scrolling, video playback, and animated transitions. |
+| **Discord MultiBot** | I worked on playback synchronization for a Discord bot that combines AI chat, music, and moderation. |
+| **Lead Platform** | I built backend integrations for a self-serve lead discovery product, including account provisioning and CRM workflows. |
+| **Mini Lead Dashboard** | I built company sign-in, lead activity history, and reporting features for a lead management dashboard. |
+
+---
+
 ## 🛠️ Tech Stack & Tools
 <div align="center">
 
